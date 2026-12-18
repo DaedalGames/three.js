@@ -179,6 +179,9 @@ function WebGLEnvironments( renderer ) {
 							entry.texture = null;
 							entry.renderTarget = null;
 
+							// The texture can come back with another image, so its capture can't be reused.
+							if ( pmremGenerator !== null ) pmremGenerator._backgroundTexture = null;
+
 						};
 
 					}

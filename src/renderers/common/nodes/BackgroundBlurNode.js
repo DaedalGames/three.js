@@ -68,6 +68,9 @@ function _getBlurredCubemap( node, renderer ) {
 				entry.texture = null;
 				entry.renderTarget = null;
 
+				// The texture can come back with another image, so its capture can't be reused.
+				generator._backgroundTexture = null;
+
 			};
 
 			const onDispose = ( event ) => {
